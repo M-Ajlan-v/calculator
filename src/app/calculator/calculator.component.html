@@ -1,0 +1,23 @@
+<div class="container">
+    <div class="display">
+        {{ displayValue }}
+    </div>
+    <div class="buttons">
+        <button class="btn" (click)="onNumClick('7')">7</button>
+        <button class="btn" (click)="onNumClick('8')">8</button>
+        <button class="btn" (click)="onNumClick('9')">9</button>
+        <button class="btn" (click)="onOperatorClick('/')">/</button>
+        <button class="btn" (click)="onNumClick('4')">4</button>
+        <button class="btn" (click)="onNumClick('5')">5</button>
+        <button class="btn" (click)="onNumClick('6')">6</button>
+        <button class="btn" (click)="onOperatorClick('*')">*</button>
+        <button class="btn" (click)="onNumClick('1')">1</button>
+        <button class="btn" (click)="onNumClick('2')">2</button>
+        <button class="btn" (click)="onNumClick('3')">3</button>
+        <button class="btn" (click)="onOperatorClick('-')">-</button>
+        <button class="btn" (click)="onClearClick()">C</button>
+        <button class="btn" (click)="onNumClick('0')">0</button>
+        <button class="btn" (click)="onEqualClick()">=</button>
+        <button class="btn" (click)="onOperatorClick('+')">+</button>
+    </div>
+</div>
